@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <title>Register | MASO Design</title>
+  </head>
+
+  <body class="grid min-h-screen place-items-center bg-slate-900 p-6 text-slate-100">
+    <a href="/">
+      <img src="/images/(TAG).png" width="500"/>
+    </a>
+      <form action="/auth/register" method="POST" class="w-full max-w-md rounded-xl border-5 border-purple-600 bg-slate-900 p-8 animate-pulse">
+      <h1 class="text-2xl font-bold text-center">Daftar Akun</h1>
+
+      <% if (error) { %>
+        <p class="mt-4 rounded bg-red-500/10 p-3 text-sm text-red-400"><%= error %></p>
+      <% } %>
+
+      <% if (success) { %>
+        <p class="mt-4 rounded bg-green-500/10 p-3 text-sm text-green-400"><%= success %></p>
+      <% } %>
+
+      <label class="mt-5 block text-sm">Nama Lengkap</label>
+      <input name="name" type="text" required class="mt-2 w-full rounded-lg bg-slate-800 p-3 outline-none ring-purple-600 focus:ring-2" placeholder="Masukkan nama" />
+
+      <label class="mt-4 block text-sm">Email</label>
+      <input name="email" type="email" required class="mt-2 w-full rounded-lg bg-slate-800 p-3 outline-none ring-purple-600 focus:ring-2" placeholder="Masukkan email" />
+
+      <label class="mt-4 block text-sm">Password</label>
+      <input name="password" type="password" required class="mt-2 w-full rounded-lg bg-slate-800 p-3 outline-none ring-purple-600 focus:ring-2" placeholder="Minimal 6 karakter" />
+
+      <label class="mt-4 block text-sm">Konfirmasi Password</label>
+      <input name="confirm_password" type="password" required class="mt-2 w-full rounded-lg bg-slate-800 p-3 outline-none ring-purple-600 focus:ring-2" placeholder="Ulangi password" />
+
+      <button class="mt-6 w-full rounded-md bg-purple-600 py-3 font-bold hover:bg-purple-800 hover:text-yellow-300 cursor-crosshair">
+        Daftar
+      </button>
+
+      <p class="mt-4 text-center text-sm text-slate-400">
+        Sudah punya akun?
+        <a href="/auth/login" class="text-purple-400 hover:underline">Masuk</a>
+      </p>
+    </form>
+  </body>
+</html>

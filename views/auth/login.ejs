@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <title>Login | MASO Design</title>
+  </head>
+
+<body class="grid grid-cols-1 place-items-center justify-center min-h-screen bg-slate-900 p-6 text-slate-100 content-center gap-y-6">
+    
+    <!-- Gambar berada di atas dan otomatis di tengah -->
+    <img src="/images/(TAG).png" width="500" class="block mb-8">
+    
+    <!-- Form berada di bawah gambar dan tepat di tengah -->
+    <form action="/auth/login" method="POST" class="w-full max-w-md rounded-xl border-5 border-purple-600 bg-slate-900 p-8 animate-pulse">
+      <h1 class="text-2xl font-bold text-center">Login Admin</h1>
+
+      <% if (error) { %>
+        <p class="mt-4 rounded bg-red-500/10 p-3 text-sm text-red-400"><%= error %></p>
+      <% } %>
+
+      <label class="mt-5 block text-sm">Email</label>
+      <input name="email" type="email" required class="mt-2 w-full rounded-lg bg-slate-800 p-3 outline-none ring-purple-600 focus:ring-2" />
+
+      <label class="mt-4 block text-sm">Password</label>
+      <input name="password" type="password" required class="mt-2 w-full rounded-lg bg-slate-800 p-3 outline-none ring-purple-600 focus:ring-2" />
+
+      <button class="mt-6 w-full rounded-md cursor-crosshair hover:bg-purple-800 hover:text-yellow-300 bg-purple-600 py-3 font-bold text-shadow-emerald-200">
+        Masuk
+      </button>
+
+      <p class="mt-4 text-center text-sm text-slate-400">
+        Belum punya akun?
+        <a href="/auth/register" class="text-purple-400 hover:underline">Daftar</a>
+      </p>
+    </form>
+</body>
+</html>

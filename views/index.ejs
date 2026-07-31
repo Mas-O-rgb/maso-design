@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MASO Design | Portfolio</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+		<link rel="icon" href="/images/MASO(vector)PNGRGB.png">
+  </head>
+
+  <body class="bg-slate-900 text-slate-100">
+		<!-- Navbar Start-->
+    <header class="fixed top-0 z-50 w-full bg-slate-900">
+      <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
+        <a href="/" class="text-xl font-black tracking-wider">
+					<img src="/images/MASO(vector)PNGRGB.png" alt="beranda" width="75">
+        </a>
+
+        <div class="flex gap-5 text-sm text-slate-300">
+          <a href="#" class="hover:text-purple-600">Beranda</a>
+          <a href="#" class="hover:text-purple-600">Kategori</a>
+          <a href="#" class="hover:text-purple-600">Teamwork</a>
+          <a href="#" class="hover:text-purple-600">Tentang Saya</a>
+          <a href="#" class="hover:text-purple-600">Kontak</a>
+        </div>
+				<% if (user) { %>
+    <span class="hidden text-slate-400 sm:block">Halo, <%= user.name %></span>
+
+    <form action="/logout" method="POST">
+      <button class="rounded-lg border border-red-400 px-3 py-2 text-red-400 hover:bg-red-400 hover:text-slate-950">
+        Logout
+      </button>
+    </form>
+  <% } else { %>
+    <a href="/auth/login" class="rounded-lg bg-cyan-400 px-3 py-2 font-semibold text-slate-950 hover:bg-cyan-300">
+      Login
+    </a>
+  <% } %>
+      </nav>
+    </header>
+		<!-- Navbar End-->
+
+		<!-- Hero Section Start -->
+		<section id="home" class="mx-auto max-w-6xl px-6 py-16 pt-36">
+	<div class="container mx-auto">
+		<!-- Menggunakan Grid: 1 kolom di mobile, 2 kolom di layar desktop (lg) -->
+		<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+			
+			<!-- Kolom Kiri: Teks dan Informasi -->
+			<div class="px-4">
+				<h1 class="text-base font-semibold text-primary md:text-xl mb-5">
+					Haloooo Brader & Sista, kenalin gua
+					<span class="block font-bold text-secondary text-4xl mt-1 lg:text-5xl">Oki Ramadhan</span>
+				</h1>
+				<img src="/images/MASO(vector)PNGRGBINNERSHADOW.png" alt="Preview" width="300" class="mb-4 rounded-lg">
+				<h2 class="font-mono text-secondary text-md mt-1 mb-5 lg:text-xl">Mas-O &copy;2024</h2>
+				<p class="font-medium text-secondary mb-10 leading-relaxed">
+					Welcome in my Universe MASO! yang suka ngubah lamunan jadi gambar nyata. Nggak usah ekspektasi tinggi-tinggi, gue cuma mau berbagi apa yang gue bikin, anggap aja ini buku harian visual. Gue percaya setiap goresan punya cerita.
+				</p>
+			</div>
+
+			<!-- Kolom Kanan: Gambar Utama -->
+			<div class="px-4">
+				<div class="relative mt-8 lg:mt-0">
+					<img src="/images/index.jpg" alt="Oki Ramadhan" class="animate-pulse w-9/12 max-w-full mx-auto rounded-lg shadow-lg">
+				</div>
+			</div>
+
+		</div>
+	</div>
+</section>
+
+		<!-- Hero Section End -->
+
+
+      <section id="karya" class="mx-auto max-w-6xl px-6 py-16">
+        <div class="mb-8 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p class="font-medium text-cyan-400">PILIHAN KARYA</p>
+            <h2 class="mt-2 text-3xl font-bold">Karya Terbaru</h2>
+          </div>
+
+          <div class="flex flex-wrap gap-2 text-sm">
+            <button class="rounded-full bg-cyan-400 px-4 py-2 font-semibold text-slate-950">
+              Semua
+            </button>
+            <button class="rounded-full border border-slate-700 px-4 py-2 hover:border-cyan-400">
+              Poster
+            </button>
+            <button class="rounded-full border border-slate-700 px-4 py-2 hover:border-cyan-400">
+              Baju
+            </button>
+            <button class="rounded-full border border-slate-700 px-4 py-2 hover:border-cyan-400">
+              Branding
+            </button>
+          </div>
+        </div>
+
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="overflow-hidden rounded-xl border border-slate-800 bg-slate-900">
+            <div class="aspect-[4/3] bg-gradient-to-br from-cyan-500 to-blue-700"></div>
+            <div class="p-5">
+              <p class="text-sm text-cyan-400">Poster Design</p>
+              <h3 class="mt-1 text-xl font-bold">Poster Konser Musik</h3>
+              <p class="mt-2 text-sm text-slate-400">Photoshop · Illustrator</p>
+            </div>
+          </article>
+
+          <article class="overflow-hidden rounded-xl border border-slate-800 bg-slate-900">
+            <div class="aspect-[4/3] bg-gradient-to-br from-fuchsia-500 to-rose-600"></div>
+            <div class="p-5">
+              <p class="text-sm text-cyan-400">Design Baju</p>
+              <h3 class="mt-1 text-xl font-bold">Streetwear Collection</h3>
+              <p class="mt-2 text-sm text-slate-400">Illustrator · Mockup</p>
+            </div>
+          </article>
+
+          <article class="overflow-hidden rounded-xl border border-slate-800 bg-slate-900">
+            <div class="aspect-[4/3] bg-gradient-to-br from-amber-400 to-orange-600"></div>
+            <div class="p-5">
+              <p class="text-sm text-cyan-400">Branding</p>
+              <h3 class="mt-1 text-xl font-bold">Kopi Senja Identity</h3>
+              <p class="mt-2 text-sm text-slate-400">Logo · Brand Guideline</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="tentang" class="border-y border-slate-800 bg-slate-900">
+        <div class="mx-auto max-w-6xl px-6 py-16">
+          <p class="font-medium text-cyan-400">TENTANG SAYA</p>
+          <h2 class="mt-2 text-3xl font-bold">Halo, saya MASO.</h2>
+          <p class="mt-4 max-w-2xl leading-7 text-slate-400">
+            Saya seorang desainer yang berfokus pada visual kreatif untuk poster,
+            apparel, dan branding.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="kontak" class="mx-auto max-w-6xl px-6 py-8 text-center text-sm text-slate-500">
+      © 2026 MASO Design. Semua hak dilindungi.
+    </footer>
+  </body>
+</html>
